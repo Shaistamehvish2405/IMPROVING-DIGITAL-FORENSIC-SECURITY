@@ -1,0 +1,29 @@
+Improving Digital Forensic Security A Secure Storage Model With Authentication and Optimal Key Generation Based Encryption
+
+
+IEEE Transaction Access on Information Forensics and Security,Volume:12,Issue Date:29.February.2024
+
+improving_digital_forensic_security
+
+
+Members
+--------
+
+
+Pid	
+Dt	
+Post
+Hc
+
+
+
+
+
+CREATE TABLE `Attacker` (
+  `id` int(11) NOT NULL auto_increment,
+  `fid` text,
+  `Data` text,
+  `dt` text,
+  `aurl` text,
+  PRIMARY KEY  (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;

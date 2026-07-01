@@ -1,0 +1,53 @@
+<style type="text/css">
+<!--
+.style1 {color: #FFFF00}
+.style2 {color: #FF0000}
+-->
+</style>
+			<table width="1200" height="129" border="3" align="left"  cellpadding="0" cellspacing="0"  style="border-collapse: collapse;  margin:10px 10px 10px 10px; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:14px;">
+        <tr>
+         	  
+<th height="63" bgcolor="#FF0000"><span class="style10 style6 style5 style3 style1">Pid</span></th>	
+<th height="63" bgcolor="#FF0000"><span class="style10 style6 style5 style3 style1">Time Delay	</span></th>
+        </tr>
+            <%@ include file="connect.jsp" %>
+            <%
+String s1,s2,s3,s4,s5,s6,s7,s8,s9,s10,s11,s12,s13,s14,s15,s16,s17,s18,s19;
+int i=0,rank=0;
+try 
+{
+	String query="select * from results"; 
+	Statement st=connection.createStatement();
+	ResultSet rs=st.executeQuery(query);
+	while ( rs.next() )
+	{
+		
+		s1=rs.getString(1);
+		s2=rs.getString(2);
+		
+		
+	
+			%>
+            <tr>
+			  
+              <td  width="74" height="60" align="center" valign="middle" ><span class="style7 style2">
+                <%out.println(s1);%>
+              </span></td>
+              <td  width="68" height="60" align="center" valign="middle"><span class="style7 style2">
+                <%out.println(s2);%>
+              </span></td>
+             
+                
+              </span></td>
+			 </tr>
+            <%
+						}
+						connection.close();
+					}
+					catch(Exception e)
+					{
+						out.println(e.getMessage());
+					}
+					%>
+      </table>
+				
